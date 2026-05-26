@@ -1,0 +1,23 @@
+.heading{
+    color: rgb(240, 115, 136);
+}
+
+img{
+    width: 300px;
+}
+
+.user-card{
+    margin: 10px;
+    width: 300px;
+    border: 1px solid #ddd;
+    box-shadow: 1px 1px 3px 1px #ddd;
+}
+
+.text{
+    padding: 5px;
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+}

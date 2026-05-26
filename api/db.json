@@ -1,0 +1,94 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "a title",
+      "views": 100
+    },
+    {
+      "id": "2",
+      "title": "another title",
+      "views": 200
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "text": "a comment about post 1",
+      "postId": "1"
+    },
+    {
+      "id": "2",
+      "text": "another comment about post 1",
+      "postId": "1"
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  },
+  "skills": [
+    {
+      "name": "HTML",
+      "id": "nawVX41psTk"
+    },
+    {
+      "name": "",
+      "id": "kHt766RJokU"
+    },
+    {
+      "name": "",
+      "id": "0RtJcxd4Sh4"
+    },
+    {
+      "name": "",
+      "id": "XCJA803HeGM"
+    },
+    {
+      "name": "PHP",
+      "id": "g8ICtAYXdqw"
+    },
+    {
+      "name": "C++",
+      "id": "DkVJhaNhl7I"
+    }
+  ],
+  "users": [
+    {
+      "name": "Ram",
+      "age": "25",
+      "email": "ram@ac.in",
+      "id": "UGt5Jfi9zgI"
+    },
+    {
+      "name": "Harry",
+      "age": 26,
+      "email": "harry@ac.com",
+      "id": "gy39pws7IBQ"
+    },
+    {
+      "name": "Peter",
+      "age": 20,
+      "email": "peter@ac.in",
+      "id": "ZIJtKKz58AI"
+    },
+    {
+      "name": "Bruce",
+      "age": 27,
+      "email": "bruce@ac.in",
+      "id": "yONut_9CJPI"
+    },
+    {
+      "name": "Gill",
+      "age": "24",
+      "email": "gill@ac.in",
+      "id": "vbIJHWLiv-A"
+    },
+    {
+      "name": "Sam",
+      "age": "30",
+      "email": "sam@.ac.in",
+      "id": "5gNwA4ecALI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
